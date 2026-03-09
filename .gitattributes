@@ -1,0 +1,4 @@
+*.php linguist-language=PHP
+*.vue linguist-language=Vue
+*.nvue linguist-language=Vue
+*.js linguist-language=JavaScript
